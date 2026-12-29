@@ -16,4 +16,4 @@ I’m drawn to the small decisions that shape how a product feels, like which ac
 
 I’m learning to spot where first-time users hesitate and to test whether a simpler layout or a clearer button label helps them move forward.
 
-我最近在学习观察新用户会在哪一步犹豫，再试着简化布局，或把按钮上的字写得更清楚，看看他们能否顺利完成操作。
+我最近在学习观察新用户会在哪一步有犹豫、有疑问，再试着简化布局，或把提供更清楚更细分的按钮，看看他们能否顺利完成操作。
