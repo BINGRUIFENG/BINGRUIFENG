@@ -10,7 +10,7 @@ I’m Bingrui, a student and independent developer. I build tools for tasks I ke
 
 I’m drawn to the small decisions that shape how a product feels, like which action stands out first, how text is spaced, and what happens when someone makes a mistake.
 
-我喜欢琢磨影响使用感受的细节，比如打开页面时第一眼能看到什么、文字间距是否舒服，以及误操作后能不能轻松撤回。
+我喜欢琢磨影响使用感受的细节，比如页面带给人的第一感觉是否舒适、文字间距是否舒服，以及误操作后能不能轻松撤回。
 
 ## Currently exploring · 近期探索
 
