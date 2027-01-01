@@ -6,6 +6,14 @@ I’m Bingrui, a student and independent developer. I build tools for tasks I ke
 
 我是 Bingrui，一名学生，也是一名独立开发者。学习中反复遇到的小麻烦，常常是我动手做工具的起点。我会用 AI 快速做出原型，再把它放回日常学习中试用。
 
+## Featured project · 代表项目
+
+[四拍 Fourcue](https://github.com/BINGRUIFENG/Fourcue-TOEFL) · [Download / 下载](https://github.com/BINGRUIFENG/Fourcue-TOEFL/releases/latest)
+
+I built Fourcue to practice all four TOEFL® sections in one sitting. It includes 17 simulated tests for Windows and keeps my recordings and answers on my computer.
+
+为了能一口气练完托福四科，我做了四拍。它内置 17 套模拟卷，支持 Windows，答题记录和录音保存在本机。
+
 ## Interests · 兴趣方向
 
 I’m drawn to the small decisions that shape how a product feels, like which action stands out first, how text is spaced, and what happens when someone makes a mistake.
